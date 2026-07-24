@@ -1,4 +1,4 @@
-# Hi there, I'm Edmond (Chunru Qiu) 👋
+# Hi, I'm Edmond (Chunru Qiu) 
 
 I'm a Computer Science undergraduate at **Concordia University** based in Montreal, specializing in **Full-Stack Engineering**, **AI Systems Integration**, and **Enterprise Automation Pipelines**. Currently expanding my impact as an AI Model Developer at Cofferral, I build scalable backend systems, robust data pipelines, and cost-aware LLM architectures.
 
@@ -34,5 +34,3 @@ I'm a Computer Science undergraduate at **Concordia University** based in Montre
 
 ---
 
-### 📈 GitHub Stats
-![Edmond's GitHub stats](https://github-readme-stats.vercel.app/api?username=Qiuchunru&show_icons=true&theme=transparent)
